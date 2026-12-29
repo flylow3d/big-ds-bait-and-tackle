@@ -342,7 +342,7 @@ table.hours tr.closed td { color: var(--muted); }
   font-weight: 800; font-size: 0.9rem; border-radius: 999px;
   padding: 0.35rem 1rem; margin-top: 0.9rem;
 }
-.open-badge .dot { width: 10px; height: 10px; border-radius: 50%; }
+.open-badge .dot { flex-shrink: 0; width: 10px; height: 10px; border-radius: 50%; }
 .open-badge.is-open { background: rgba(61, 90, 74, 0.15); color: var(--pine-deep); }
 .open-badge.is-open .dot { background: #3f8a5f; box-shadow: 0 0 0 4px rgba(63,138,95,0.25); }
 .open-badge.is-closed { background: rgba(194, 79, 4, 0.1); color: var(--blaze-deep); }
